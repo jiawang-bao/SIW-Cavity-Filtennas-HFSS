@@ -1,0 +1,74 @@
+cff-version: 1.2.0
+message: Cite the paper for each design used. The README maps the files to the references below. A citation to the collection alone is insufficient.
+title: SIW Cavity Filtennas and Dual-Polarized Slot Antennas
+authors:
+- family-names: Li
+  given-names: Jiawang
+url: https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS
+license-url: https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS/blob/main/LICENSE.md
+references:
+- type: article
+  authors:
+  - family-names: Li
+    given-names: Jiawang
+  - family-names: Aliakbari
+    given-names: Hanieh
+  title: Flat-Gain, Single-Layer Annular Cavity Filtenna Based on TM and Quasi-TM Modes
+  year: 2025
+  doi: 10.1109/LAWP.2025.3563353
+  journal: IEEE Antennas and Wireless Propagation Letters
+  volume: 24
+  issue: 11
+  start: 4172
+  end: 4176
+- type: article
+  authors:
+  - family-names: Li
+    given-names: Jiawang
+  - family-names: Xiang
+    given-names: Lei
+  - family-names: Shi
+    given-names: Yitong
+  - family-names: Wu
+    given-names: Xin Yu
+  - family-names: Hong
+    given-names: Wei
+  title: Single-Layer Millimeter-Wave Filtenna With Quasi-Elliptic Gain Response Under Dual-Mode Resonance
+  year: 2024
+  doi: 10.1109/LAWP.2024.3408044
+  journal: IEEE Antennas and Wireless Propagation Letters
+  volume: 23
+  issue: 9
+  start: 2797
+  end: 2801
+- type: article
+  authors:
+  - family-names: Li
+    given-names: Jiawang
+  - family-names: Cao
+    given-names: Yu Yan
+  title: Filtenna-Oriented Mode Control and Resonance Fusion in Square SIW Cavities for 5G Millimeter-Wave Applications
+  year: 2025
+  doi: 10.1109/LAWP.2025.3604063
+  journal: IEEE Antennas and Wireless Propagation Letters
+  volume: 24
+  issue: 11
+  start: 4167
+  end: 4171
+- type: article
+  authors:
+  - family-names: Li
+    given-names: Jiawang
+  - family-names: Xiang
+    given-names: Lei
+  - family-names: Shi
+    given-names: Yitong
+  - family-names: Liu
+    given-names: Huimin
+  title: Single-Layer Dual-Polarized Millimeter Wave Slot Antenna Using Nested Radiators Under Four Resonance Modes
+  year: 2025
+  doi: 10.1002/mop.70132
+  journal: Microwave and Optical Technology Letters
+  volume: 67
+  issue: 2
+  start: e70132

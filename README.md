@@ -1,5 +1,7 @@
 # SIW Cavity Filtennas and Dual-Polarized Slot Antennas
 
+> **Noncommercial use only.** Credit Jiawang Li and [cite the paper for each design you use](#publications). [License terms](LICENSE.md)
+
 Each of the **four papers** has its own Ansys HFSS project and illustrated guide. Three designs use annular, circular or square substrate-integrated waveguide (SIW) cavities for filtering. The fourth uses two nested cavities and orthogonal slots for dual polarization.
 
 [Download all four projects, guides and drawings](https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS/archive/refs/heads/main.zip)
@@ -39,7 +41,11 @@ Open **[1111.aedt](https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS/raw/
 
 ## Publications
 
-- [Flat-Gain, Single-Layer Annular Cavity Filtenna Based on TM and Quasi-TM Modes](https://doi.org/10.1109/LAWP.2025.3563353)
-- [Single-Layer Millimeter-Wave Filtenna With Quasi-Elliptic Gain Response Under Dual-Mode Resonance](https://doi.org/10.1109/LAWP.2024.3408044)
-- [Filtenna-Oriented Mode Control and Resonance Fusion in Square SIW Cavities for 5G Millimeter-Wave Applications](https://doi.org/10.1109/LAWP.2025.3604063)
-- [Single-Layer Dual-Polarized Millimeter Wave Slot Antenna Using Nested Radiators Under Four Resonance Modes](https://doi.org/10.1002/mop.70132)
+Cite the paper for each design you use, including when you publish only simulation results. For a guide or drawing, cite the same paper as its design. The [citation file](CITATION.cff) includes full author lists and publication details.
+
+| Project or design | Required paper |
+| --- | --- |
+| `loop.aedt` | [Flat-Gain, Single-Layer Annular Cavity Filtenna Based on TM and Quasi-TM Modes](https://doi.org/10.1109/LAWP.2025.3563353) |
+| `filtenna_hfss2020.aedt` | [Single-Layer Millimeter-Wave Filtenna With Quasi-Elliptic Gain Response Under Dual-Mode Resonance](https://doi.org/10.1109/LAWP.2024.3408044) |
+| `rectangle.aedt` · element and arrays | [Filtenna-Oriented Mode Control and Resonance Fusion in Square SIW Cavities for 5G Millimeter-Wave Applications](https://doi.org/10.1109/LAWP.2025.3604063) |
+| `1111.aedt` | [Single-Layer Dual-Polarized Millimeter Wave Slot Antenna Using Nested Radiators Under Four Resonance Modes](https://doi.org/10.1002/mop.70132) |
