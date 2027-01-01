@@ -1,6 +1,8 @@
 # SIW Cavity Filtennas and Dual-Polarized Slot Antennas
 
-> **Noncommercial use only.** [Cite the paper for each design you use](#publications). [License terms](LICENSE.md)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-E97826)](LICENSE.md) [![Citation guide](https://img.shields.io/badge/Citation-Papers-1674B8)](#publications)
+
+For noncommercial use only. Please cite the [paper for each design you use](#publications).
 
 Each of the **four papers** has its own Ansys HFSS project and illustrated guide. Three designs use annular, circular or square substrate-integrated waveguide (SIW) cavities for filtering. The fourth uses two nested cavities and orthogonal slots for dual polarization.
 
@@ -41,9 +43,9 @@ Open **[1111.aedt](https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS/raw/
 
 ## Publications
 
-Cite the paper for each design you use, including when you publish only simulation results. For a guide or drawing, cite the same paper as its design. The [citation file](CITATION.cff) includes full author lists and publication details.
+Please cite the paper associated with each model, guide or drawing you use, including when you report simulation results. The [citation file](CITATION.cff) includes full author lists and publication details.
 
-| Project or design | Required paper |
+| Project or design | Corresponding paper |
 | --- | --- |
 | `loop.aedt` | [Flat-Gain, Single-Layer Annular Cavity Filtenna Based on TM and Quasi-TM Modes](https://doi.org/10.1109/LAWP.2025.3563353) |
 | `filtenna_hfss2020.aedt` | [Single-Layer Millimeter-Wave Filtenna With Quasi-Elliptic Gain Response Under Dual-Mode Resonance](https://doi.org/10.1109/LAWP.2024.3408044) |
