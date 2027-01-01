@@ -1,6 +1,6 @@
 # Flat-Gain, Single-Layer Annular Cavity Filtenna Based on TM and Quasi-TM Modes
 
-[All three projects](README.md) · [Download the HFSS project](https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS/raw/refs/heads/main/loop.aedt) · [View loop.aedt](loop.aedt) · [Read the paper](https://doi.org/10.1109/LAWP.2025.3563353)
+[All projects](README.md) · [Download the HFSS project](https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS/raw/refs/heads/main/loop.aedt) · [View loop.aedt](loop.aedt) · [Read the paper](https://doi.org/10.1109/LAWP.2025.3563353)
 
 Start with **`step27`** in `loop.aedt`. This design uses the **5.1 mm feed offset** shown in Fig. 2 of the paper. Two concentric rings of copper vias form an annular substrate-integrated waveguide (SIW) cavity on a 19 mm circular board. An offset post excites the cavity, and a half-moon slot in the top copper radiates the signal.
 

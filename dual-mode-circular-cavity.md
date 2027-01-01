@@ -1,6 +1,6 @@
 # Single-Layer Millimeter-Wave Filtenna With Quasi-Elliptic Gain Response Under Dual-Mode Resonance
 
-[All three projects](README.md) · [Download the HFSS project](https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS/raw/refs/heads/main/filtenna_hfss2020.aedt) · [View filtenna_hfss2020.aedt](filtenna_hfss2020.aedt) · [Read the paper](https://doi.org/10.1109/LAWP.2024.3408044)
+[All projects](README.md) · [Download the HFSS project](https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS/raw/refs/heads/main/filtenna_hfss2020.aedt) · [View filtenna_hfss2020.aedt](filtenna_hfss2020.aedt) · [Read the paper](https://doi.org/10.1109/LAWP.2024.3408044)
 
 Open **`filtenna`** for the final antenna in Fig. 2(d). A ring of 38 copper vias forms a circular substrate-integrated waveguide (SIW) cavity on an **11 × 11 mm** board. The feed excites two cavity modes, TM<sub>210</sub> and TM<sub>020</sub>, which radiate through the same curved slot. A smaller post opposite the slot improves rejection below the passband.
 

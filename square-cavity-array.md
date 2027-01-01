@@ -1,6 +1,6 @@
 # Filtenna-Oriented Mode Control and Resonance Fusion in Square SIW Cavities for 5G Millimeter-Wave Applications
 
-[All three projects](README.md) · [Download the HFSS project](https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS/raw/refs/heads/main/rectangle.aedt) · [View the project file](rectangle.aedt) · [Read the paper](https://doi.org/10.1109/LAWP.2025.3604063)
+[All projects](README.md) · [Download the HFSS project](https://github.com/jiawang-bao/SIW-Cavity-Filtennas-HFSS/raw/refs/heads/main/rectangle.aedt) · [View the project file](rectangle.aedt) · [Read the paper](https://doi.org/10.1109/LAWP.2025.3604063)
 
 Open **`rectangle_array`** in [rectangle.aedt](rectangle.aedt) for the **1 × 8 linear array** studied in Fig. 9. Eight square substrate-integrated waveguide (SIW) cavities share via walls on a 49 × 7 mm board. Each cavity has its own coaxial feed and a rectangular radiating slot.
 
@@ -22,7 +22,7 @@ The drawing follows the HFSS geometry. The layers are separated for clarity, the
 
 The single element has a shorting-post radius of 0.53 mm. In the eight-element array it is 0.55 mm. Both use a 4.0 × 0.6 mm slot.
 
-For the two-port circular design in this file, open `step24` and see the [nested radiators guide](nested-radiators.md).
+The two-port `step24` in this file has aligned slots. For the dual-polarized antenna with orthogonal slots, open [`1111.aedt` → `ok`](nested-radiators.md).
 
 ## Inspect the 30 GHz scan
 
