@@ -22,6 +22,8 @@ The drawing follows the HFSS geometry. The layers are separated for clarity, the
 
 The single element has a shorting-post radius of 0.53 mm. In the eight-element array it is 0.55 mm. Both use a 4.0 × 0.6 mm slot.
 
+For the two-port circular design in this file, open `step24` and see the [nested radiators guide](nested-radiators.md).
+
 ## Inspect the 30 GHz scan
 
 1. Open `rectangle_array`, run the validation check and solve `Setup5`. For frequency-dependent results, also run `Sweep`. The project includes report definitions. Generate the solution data locally.

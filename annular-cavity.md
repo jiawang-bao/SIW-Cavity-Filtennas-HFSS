@@ -35,6 +35,8 @@ The project header identifies Ansys Electronics Desktop **2023 R1**. The paper d
 | `step29`, `step34` | Feed offset increased to 5.4 mm | 16–22 GHz, 100 points and 13–26 GHz, 60 points, respectively |
 | `step24`, `step25` | Two-port variants | 14–23 GHz, 50 points each |
 
+The [two-port design previews](nested-radiators.md#two-port-designs-in-the-collection) distinguish `step24` and `step25` in this file from `step24` in `rectangle.aedt`.
+
 The project also retains `step32`, `step33`, `dual_beam`, `FILTER` and `FILTER1`. To compare the two eigenmode designs, run `Setup1` in each and identify the modes by their field distributions.
 
 ### Geometry and material notes
