@@ -37,10 +37,9 @@ The [published antenna](https://doi.org/10.1002/mop.70132) uses two orthogonal s
 
 [![Top views at the same scale. The published 17 mm board has orthogonal slots. The 19 mm board in step24 has both slots on the same side.](nested-radiators.svg)](nested-radiators.md)
 
-## Source revisions
+## Publications
 
-The three HFSS files and the first three guides’ six figures come from the commits below. The [fourth guide](nested-radiators.md) includes an original comparison drawing and the three two-port previews embedded in the project files.
-
-- [Flat-Gain, Single-Layer Annular Cavity Filtenna Based on TM and Quasi-TM Modes](https://github.com/jiawang-bao/Flat-Gain-Single-Layer-Annular-Cavity-Filtenna-Based-on-TM-and-Quasi-TM-Modes/commit/bb881be0056a275df94d6092b5728761a667a066)
-- [Single-Layer Millimeter-Wave Filtenna With Quasi-Elliptic Gain Response Under Dual-Mode Resonance](https://github.com/jiawang-bao/Single-Layer-Millimeter-Wave-Filtenna-With-Quasi-Elliptic-Gain-Response-Under-Dual-Mode-Resonance/commit/00128d84eef7ac805d873bb626ead6c3f807a0fc)
-- [Filtenna-Oriented Mode Control and Resonance Fusion in Square SIW Cavities for 5G Millimeter-Wave Applications](https://github.com/jiawang-bao/Filtenna-Oriented-Mode-Control-and-Resonance-Fusion-in-Square-SIW-Cavities-for-5G-mmWaveApplications/commit/525349f13038ca7894c6ab9fe4e5821c3d8a3cec)
+- [Flat-Gain, Single-Layer Annular Cavity Filtenna Based on TM and Quasi-TM Modes](https://doi.org/10.1109/LAWP.2025.3563353)
+- [Single-Layer Millimeter-Wave Filtenna With Quasi-Elliptic Gain Response Under Dual-Mode Resonance](https://doi.org/10.1109/LAWP.2024.3408044)
+- [Filtenna-Oriented Mode Control and Resonance Fusion in Square SIW Cavities for 5G Millimeter-Wave Applications](https://doi.org/10.1109/LAWP.2025.3604063)
+- [Single-Layer Dual-Polarized Millimeter Wave Slot Antenna Using Nested Radiators Under Four Resonance Modes](https://doi.org/10.1002/mop.70132)
